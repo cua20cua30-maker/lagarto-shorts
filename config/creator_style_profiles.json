@@ -33,7 +33,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004342+00:00"
+      "updated_at": "2026-11-29T02:48:16.776900+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -61,7 +61,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004460+00:00"
+      "updated_at": "2026-11-29T02:48:16.777045+00:00"
     },
     "AuronPlay": {
       "hook_types": [
@@ -90,7 +90,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004559+00:00"
+      "updated_at": "2026-11-29T02:48:16.777208+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -110,7 +110,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-11-28T21:31:58.004647+00:00"
+      "updated_at": "2026-11-29T02:48:16.777357+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -130,7 +130,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004768+00:00"
+      "updated_at": "2026-11-29T02:48:16.777584+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -208,7 +208,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004864+00:00"
+      "updated_at": "2026-11-29T02:48:16.777751+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -232,7 +232,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-11-28T21:31:58.004932+00:00"
+      "updated_at": "2026-11-29T02:48:16.777865+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -357,5 +357,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-11-28T21:31:58.004934+00:00"
+  "updated_at": "2026-11-29T02:48:16.777868+00:00"
 }
