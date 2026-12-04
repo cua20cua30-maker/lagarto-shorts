@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-04T09:06:29.248765+00:00"
+      "updated_at": "2026-12-04T18:14:38.768274+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -52,7 +52,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-04T09:06:29.248878+00:00"
+      "updated_at": "2026-12-04T18:14:38.768390+00:00"
     },
     "AuronPlay": {
       "hook_types": [
@@ -72,7 +72,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-04T09:06:29.248915+00:00"
+      "updated_at": "2026-12-04T18:14:38.768429+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -100,7 +100,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-04T09:06:29.249025+00:00"
+      "updated_at": "2026-12-04T18:14:38.768541+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -120,7 +120,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-04T09:06:29.249158+00:00"
+      "updated_at": "2026-12-04T18:14:38.768676+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -140,7 +140,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-04T09:06:29.249196+00:00"
+      "updated_at": "2026-12-04T18:14:38.768749+00:00"
     },
     "WestCOL": {
       "hook_types": [
@@ -180,11 +180,11 @@
       ],
       "pacing": [
         {
-          "pattern": "medium_hook",
+          "pattern": "long_context_hook",
           "observations": 2
         },
         {
-          "pattern": "long_context_hook",
+          "pattern": "medium_hook",
           "observations": 1
         }
       ],
@@ -193,7 +193,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-04T09:06:29.249289+00:00"
+      "updated_at": "2026-12-04T18:14:38.768855+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -217,7 +217,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-04T09:06:29.249377+00:00"
+      "updated_at": "2026-12-04T18:14:38.768943+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -342,5 +342,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-04T09:06:29.249378+00:00"
+  "updated_at": "2026-12-04T18:14:38.768945+00:00"
 }
