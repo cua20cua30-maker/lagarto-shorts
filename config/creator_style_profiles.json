@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-06T08:32:04.211170+00:00"
+      "updated_at": "2026-12-06T17:39:06.777450+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -48,7 +48,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-06T08:32:04.211323+00:00"
+      "updated_at": "2026-12-06T17:39:06.777606+00:00"
     },
     "AuronPlay": {
       "hook_types": [
@@ -68,7 +68,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-06T08:32:04.211374+00:00"
+      "updated_at": "2026-12-06T17:39:06.777667+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -88,7 +88,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-06T08:32:04.211473+00:00"
+      "updated_at": "2026-12-06T17:39:06.777794+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -108,7 +108,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-06T08:32:04.211631+00:00"
+      "updated_at": "2026-12-06T17:39:06.778032+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -132,7 +132,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-06T08:32:04.211716+00:00"
+      "updated_at": "2026-12-06T17:39:06.778147+00:00"
     },
     "WestCOL": {
       "hook_types": [
@@ -185,7 +185,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-06T08:32:04.211849+00:00"
+      "updated_at": "2026-12-06T17:39:06.778319+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -218,7 +218,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-06T08:32:04.211950+00:00"
+      "updated_at": "2026-12-06T17:39:06.778449+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -343,5 +343,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-06T08:32:04.211952+00:00"
+  "updated_at": "2026-12-06T17:39:06.778452+00:00"
 }
