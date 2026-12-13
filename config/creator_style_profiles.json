@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-12T08:35:15.586852+00:00"
+      "updated_at": "2026-12-13T00:52:44.516464+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -48,7 +48,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-12T08:35:15.587021+00:00"
+      "updated_at": "2026-12-13T00:52:44.516612+00:00"
     },
     "AuronPlay": {
       "hook_types": [
@@ -72,7 +72,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-12T08:35:15.587121+00:00"
+      "updated_at": "2026-12-13T00:52:44.516730+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -101,7 +101,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-12T08:35:15.587298+00:00"
+      "updated_at": "2026-12-13T00:52:44.516904+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -121,7 +121,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-12T08:35:15.587495+00:00"
+      "updated_at": "2026-12-13T00:52:44.517096+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -194,22 +194,22 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-12T08:35:15.587644+00:00"
+      "updated_at": "2026-12-13T00:52:44.517192+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
         {
           "pattern": "context_open",
-          "observations": 2
+          "observations": 3
         }
       ],
       "pacing": [
         {
-          "pattern": "medium_hook",
-          "observations": 1
+          "pattern": "short_hook",
+          "observations": 2
         },
         {
-          "pattern": "short_hook",
+          "pattern": "medium_hook",
           "observations": 1
         }
       ],
@@ -217,8 +217,8 @@
       "reaction_patterns": [],
       "story_structures": [],
       "learned_examples": [],
-      "sample_count": 2,
-      "updated_at": "2026-12-12T08:35:15.587718+00:00"
+      "sample_count": 3,
+      "updated_at": "2026-12-13T00:52:44.517285+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -343,5 +343,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-12T08:35:15.587720+00:00"
+  "updated_at": "2026-12-13T00:52:44.517288+00:00"
 }
