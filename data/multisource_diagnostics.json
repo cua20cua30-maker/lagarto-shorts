@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-15T16:55:52.816793+00:00",
+  "generated_at": "2026-12-16T07:52:08.570631+00:00",
   "mode": "vod_only",
   "results": [
     {
@@ -17,7 +17,7 @@
       "status": "ok",
       "login": "rubius",
       "vods_seen": 20,
-      "recent_vods": 1
+      "recent_vods": 0
     },
     {
       "creator": "AuronPlay",
@@ -33,7 +33,7 @@
       "status": "ok",
       "login": "elxokas",
       "vods_seen": 20,
-      "recent_vods": 6
+      "recent_vods": 7
     },
     {
       "creator": "Peereira7",
@@ -48,7 +48,7 @@
       "platform": "twitch",
       "status": "ok",
       "login": "ibai",
-      "vods_seen": 20,
+      "vods_seen": 19,
       "recent_vods": 0
     },
     {
@@ -65,7 +65,7 @@
       "status": "ok",
       "login": "thegrefg",
       "vods_seen": 20,
-      "recent_vods": 3
+      "recent_vods": 4
     },
     {
       "creator": "Juan Guarnizo",
@@ -73,7 +73,7 @@
       "status": "ok",
       "login": "juansguarnizo",
       "vods_seen": 20,
-      "recent_vods": 2
+      "recent_vods": 1
     },
     {
       "creator": "Davoo Xeneize",
