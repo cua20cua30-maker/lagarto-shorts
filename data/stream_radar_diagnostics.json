@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:43:59.965801+00:00",
+  "generated_at": "2026-12-17T06:52:41.656536+00:00",
   "results": [
     {
       "creator": "IlloJuan",
@@ -47,7 +47,7 @@
       "platform": "twitch",
       "status": "ok",
       "login": "ibai",
-      "vods_seen": 19,
+      "vods_seen": 18,
       "recent_vods": 0
     },
     {
@@ -72,7 +72,7 @@
       "status": "ok",
       "login": "juansguarnizo",
       "vods_seen": 20,
-      "recent_vods": 0
+      "recent_vods": 1
     },
     {
       "creator": "Davoo Xeneize",

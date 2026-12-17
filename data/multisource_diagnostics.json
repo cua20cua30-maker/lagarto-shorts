@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T00:44:03.821268+00:00",
+  "generated_at": "2026-12-17T06:52:44.599577+00:00",
   "mode": "vod_only",
   "results": [
     {
@@ -48,7 +48,7 @@
       "platform": "twitch",
       "status": "ok",
       "login": "ibai",
-      "vods_seen": 19,
+      "vods_seen": 18,
       "recent_vods": 0
     },
     {
@@ -73,7 +73,7 @@
       "status": "ok",
       "login": "juansguarnizo",
       "vods_seen": 20,
-      "recent_vods": 0
+      "recent_vods": 1
     },
     {
       "creator": "Davoo Xeneize",
