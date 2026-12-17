@@ -1,4 +1,630 @@
 {
   "schema_version": 1,
-  "jobs": []
+  "generated_at": "2026-12-17T22:39:54.027913+00:00",
+  "jobs": [
+    {
+      "job_id": "render:clip:twitch:vod:2961347166",
+      "clip_id": "clip:twitch:vod:2961347166",
+      "candidate_id": "twitch:vod:2961347166",
+      "source_url": "https://www.twitch.tv/videos/2961347166",
+      "source_creator": "IlloJuan",
+      "title": "RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12",
+      "strategy": {
+        "candidate_id": "twitch:vod:2961347166",
+        "source_creator": "IlloJuan",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2961347166"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2960434744",
+      "clip_id": "clip:twitch:vod:2960434744",
+      "candidate_id": "twitch:vod:2960434744",
+      "source_url": "https://www.twitch.tv/videos/2960434744",
+      "source_creator": "AuronPlay",
+      "title": "❤️‍🩹 SANATORIO CON CAROLA #3 ❤️‍🩹 ¿se viene sorpresa hoy?",
+      "strategy": {
+        "candidate_id": "twitch:vod:2960434744",
+        "source_creator": "AuronPlay",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2960434744"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2960502629",
+      "clip_id": "clip:twitch:vod:2960502629",
+      "candidate_id": "twitch:vod:2960502629",
+      "source_url": "https://www.twitch.tv/videos/2960502629",
+      "source_creator": "ElXokas",
+      "title": "👌HEMOS TUMBADO LA CUENTA DE ALTAVOZ NECESARIO👌BULOS, CULTURA GENERAL Y LUEGO RAID👌",
+      "strategy": {
+        "candidate_id": "twitch:vod:2960502629",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2960502629"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2960389450",
+      "clip_id": "clip:twitch:vod:2960389450",
+      "candidate_id": "twitch:vod:2960389450",
+      "source_url": "https://www.twitch.tv/videos/2960389450",
+      "source_creator": "Peereira7",
+      "title": "🟥EL MEJOR STREAM🟥MINECRAFT 2🟥SOON🟥LONG STREAM🟥FART GAMES🟥PRAT FALL🟥FULL GANGA🟥MARIO KART🟥ROCKET LEAGUE🟥MEGA SHOW🟥CLIP FARMING🟥",
+      "strategy": {
+        "candidate_id": "twitch:vod:2960389450",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2960389450"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2959889414",
+      "clip_id": "clip:twitch:vod:2959889414",
+      "candidate_id": "twitch:vod:2959889414",
+      "source_url": "https://www.twitch.tv/videos/2959889414",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2959889414",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2959889414"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2960860666",
+      "clip_id": "clip:twitch:vod:2960860666",
+      "candidate_id": "twitch:vod:2960860666",
+      "source_url": "https://www.twitch.tv/videos/2960860666",
+      "source_creator": "Juan Guarnizo",
+      "title": "IRL EL KEY LENTO (EL PUEBLO DE JASON) TACÓN O ME VOY 😛",
+      "strategy": {
+        "candidate_id": "twitch:vod:2960860666",
+        "source_creator": "Juan Guarnizo",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2960860666"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2959527728",
+      "clip_id": "clip:twitch:vod:2959527728",
+      "candidate_id": "twitch:vod:2959527728",
+      "source_url": "https://www.twitch.tv/videos/2959527728",
+      "source_creator": "AuronPlay",
+      "title": "❤️‍🩹 EL SANATORIO #2 ❤️‍🩹 CON CAROLA Y MARIA",
+      "strategy": {
+        "candidate_id": "twitch:vod:2959527728",
+        "source_creator": "AuronPlay",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2959527728"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2958779711",
+      "clip_id": "clip:twitch:vod:2958779711",
+      "candidate_id": "twitch:vod:2958779711",
+      "source_url": "https://www.twitch.tv/videos/2958779711",
+      "source_creator": "ElXokas",
+      "title": "CULTURA GENERAL Y LUEGO🧟ÚLTIMO DÍA DE HYJAL🧟TODO O NADA🧟MATAREMOS ALGÚN BOSS?🧟",
+      "strategy": {
+        "candidate_id": "twitch:vod:2958779711",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2958779711"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2958624248",
+      "clip_id": "clip:twitch:vod:2958624248",
+      "candidate_id": "twitch:vod:2958624248",
+      "source_url": "https://www.twitch.tv/videos/2958624248",
+      "source_creator": "AuronPlay",
+      "title": "❤️‍🩹 EL SANATORIO #1 ❤️‍🩹 CON UN VIKINGO NÓRDICO MUY GUAPO. Fabiana muertaza de época",
+      "strategy": {
+        "candidate_id": "twitch:vod:2958624248",
+        "source_creator": "AuronPlay",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2958624248"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2959664383",
+      "clip_id": "clip:twitch:vod:2959664383",
+      "candidate_id": "twitch:vod:2959664383",
+      "source_url": "https://www.twitch.tv/videos/2959664383",
+      "source_creator": "ElXokas",
+      "title": "🥳DÍA DE FIESTA🥳DE LA QUE TE VA A DAR ESTA🥳RAID DE 10 EN EL WOW🥳TIRAMOS CONTENIDO Y JODEMOS CAPRICORNIO🥳(O ESO ESPERO XD)🥳",
+      "strategy": {
+        "candidate_id": "twitch:vod:2959664383",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2959664383"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2958127940",
+      "clip_id": "clip:twitch:vod:2958127940",
+      "candidate_id": "twitch:vod:2958127940",
+      "source_url": "https://www.twitch.tv/videos/2958127940",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2958127940",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2958127940"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2956901227",
+      "clip_id": "clip:twitch:vod:2956901227",
+      "candidate_id": "twitch:vod:2956901227",
+      "source_url": "https://www.twitch.tv/videos/2956901227",
+      "source_creator": "Peereira7",
+      "title": "🟥EL MEJOR STREAMER🟥OUTLAST 2🟥TERROR NIGHT🟥SOY DIOS🟥ROCKET LEAGUE🟥TORNEO🟥A POR EL 3🟥NO FALLO🟥SHOW DAY🟥SHORT STREAM🟥CLIP FARMING🟥",
+      "strategy": {
+        "candidate_id": "twitch:vod:2956901227",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2956901227"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2956112728",
+      "clip_id": "clip:twitch:vod:2956112728",
+      "candidate_id": "twitch:vod:2956112728",
+      "source_url": "https://www.twitch.tv/videos/2956112728",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2956112728",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2956112728"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2955863720",
+      "clip_id": "clip:twitch:vod:2955863720",
+      "candidate_id": "twitch:vod:2955863720",
+      "source_url": "https://www.twitch.tv/videos/2955863720",
+      "source_creator": "IlloJuan",
+      "title": "2009 TYPE STREAM ⭐ LEFT 4 DEAD CUSTOMIZADO 🧟‍♂️ CLAUDEADA 🤖 - Left 4 Dead 2 ft. Andrés y Guille",
+      "strategy": {
+        "candidate_id": "twitch:vod:2955863720",
+        "source_creator": "IlloJuan",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2955863720"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2955684337",
+      "clip_id": "clip:twitch:vod:2955684337",
+      "candidate_id": "twitch:vod:2955684337",
+      "source_url": "https://www.twitch.tv/videos/2955684337",
+      "source_creator": "Peereira7",
+      "title": "☢️EL MEJOR STREAMER☢️OUTLAST 2☢️SHADY JOB☢️WITH GANGA☢️MINECRAFT 2 SOON☢️ROCKET LEAGUE☢️SHORT STREAM☢️SHOW DAY☢️CLIP FARMING☢️TERROR☢️GAS☢️",
+      "strategy": {
+        "candidate_id": "twitch:vod:2955684337",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2955684337"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2961560105",
+      "clip_id": "clip:twitch:vod:2961560105",
+      "candidate_id": "twitch:vod:2961560105",
+      "source_url": "https://www.twitch.tv/videos/2961560105",
+      "source_creator": "Juan Guarnizo",
+      "title": "IRL DISPARANDO POR PRIMERA VEZ 😈",
+      "strategy": {
+        "candidate_id": "twitch:vod:2961560105",
+        "source_creator": "Juan Guarnizo",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2026-12-17T22:39:53.497606+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2961560105"
+    }
+  ]
 }
