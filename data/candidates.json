@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-12-18T07:49:16.223023+00:00",
+  "generated_at": "2026-12-18T14:40:37.782084+00:00",
   "mode": "vod_only",
   "source_priority": [
     "twitch",
@@ -42,9 +42,9 @@
       "source_id": "2961347166",
       "title": "RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12",
       "duration_raw": "8h55m50s",
-      "score": 47.89,
+      "score": 46.91,
       "radar_rank": 0,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-17T17:02:21Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -53,8 +53,8 @@
       "uploader_verified": true,
       "uploader": "IlloJuan",
       "uploader_id": "90075649",
-      "view_count": 817464,
-      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/67bf69dcd42e6bb5a1e5_illojuan_318630871266_1797526936//thumb/thumb0-%{width}x%{height}.jpg"
+      "view_count": 841921,
+      "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/67bf69dcd42e6bb5a1e5_illojuan_318630871266_1797526936//thumb/thumb1-%{width}x%{height}.jpg"
     },
     {
       "candidate_id": "twitch:vod:2960434744",
@@ -67,9 +67,9 @@
       "source_id": "2960434744",
       "title": "❤️‍🩹 SANATORIO CON CAROLA #3 ❤️‍🩹 ¿se viene sorpresa hoy?",
       "duration_raw": "4h13m40s",
-      "score": 53.35,
+      "score": 52.37,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-16T16:16:25Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -78,7 +78,7 @@
       "uploader_verified": true,
       "uploader": "auronplay",
       "uploader_id": "459331509",
-      "view_count": 358167,
+      "view_count": 359911,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/d0e491e1aee6ab32f0ab_auronplay_318621906018_1797437777//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -92,9 +92,9 @@
       "source_id": "2960502629",
       "title": "👌HEMOS TUMBADO LA CUENTA DE ALTAVOZ NECESARIO👌BULOS, CULTURA GENERAL Y LUEGO RAID👌",
       "duration_raw": "8h28m31s",
-      "score": 43.9,
+      "score": 42.99,
       "radar_rank": 0,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-16T17:49:00Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -103,7 +103,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 236843,
+      "view_count": 238063,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/b34a7195ad16892eb3a8_elxokas_319640147815_1797443335//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -117,9 +117,9 @@
       "source_id": "2961297358",
       "title": "☢️EL MEJOR STREAM☢️MINECRAFT 2☢️MAÑANA☢️TRAILER☢️FART GAMES☢️BUSCANDO AL PERRO☢️ROCKET LEAGUE☢️W PACHE Y VICTOR MUÑOZ☢️SHOW DAY☢️LONG STREAM",
       "duration_raw": "4h37m47s",
-      "score": 45.5,
+      "score": 44.58,
       "radar_rank": 0,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-17T15:53:45Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -128,7 +128,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 207412,
+      "view_count": 208568,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/a2e99f5805ca7ae92b10_peereira7_318686605539_1797522818//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -142,9 +142,9 @@
       "source_id": "2959889414",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "24h24m40s",
-      "score": 41.99,
+      "score": 41.01,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-15T23:45:20Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -153,7 +153,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 266510,
+      "view_count": 266520,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/3a9b586b1a77df71cd42_thegrefg_318617606626_1797378313//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -167,9 +167,9 @@
       "source_id": "2961560105",
       "title": "IRL DISPARANDO POR PRIMERA VEZ 😈",
       "duration_raw": "2h20m51s",
-      "score": 37.27,
+      "score": 36.33,
       "radar_rank": 0,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-17T21:30:26Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -178,7 +178,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 75520,
+      "view_count": 75980,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/a0e1c3ddffcb20a6bcfb_juansguarnizo_321647285982_1797543021//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -192,9 +192,9 @@
       "source_id": "2961313837",
       "title": "❤️‍🩹 SANATORIO CON CAROLA #4 ❤️‍🩹 HOY SÍ TENEMOS QUE PASÁRNOSLO",
       "duration_raw": "3h37m0s",
-      "score": 47.78,
+      "score": 46.8,
       "radar_rank": 0,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-17T16:16:24Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -203,7 +203,7 @@
       "uploader_verified": true,
       "uploader": "auronplay",
       "uploader_id": "459331509",
-      "view_count": 253877,
+      "view_count": 259610,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/d7886ae01bae99f17690_auronplay_318686791523_1797524175//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -217,9 +217,9 @@
       "source_id": "2960389450",
       "title": "🟥EL MEJOR STREAM🟥MINECRAFT 2🟥SOON🟥LONG STREAM🟥FART GAMES🟥PRAT FALL🟥FULL GANGA🟥MARIO KART🟥ROCKET LEAGUE🟥MEGA SHOW🟥CLIP FARMING🟥",
       "duration_raw": "8h8m11s",
-      "score": 44.19,
+      "score": 43.21,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-16T15:07:20Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -228,7 +228,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 373036,
+      "view_count": 373527,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/17a7fc67192ee0bdaafd_peereira7_318677132131_1797433635//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -242,9 +242,9 @@
       "source_id": "2959527728",
       "title": "❤️‍🩹 EL SANATORIO #2 ❤️‍🩹 CON CAROLA Y MARIA",
       "duration_raw": "3h45m20s",
-      "score": 40.91,
+      "score": 39.93,
       "radar_rank": 2,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-15T16:11:10Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -253,7 +253,7 @@
       "uploader_verified": true,
       "uploader": "auronplay",
       "uploader_id": "459331509",
-      "view_count": 387618,
+      "view_count": 388849,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/c90ec3abe80bfd416f6e_auronplay_318667910756_1797351062//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -267,9 +267,9 @@
       "source_id": "2958779711",
       "title": "CULTURA GENERAL Y LUEGO🧟ÚLTIMO DÍA DE HYJAL🧟TODO O NADA🧟MATAREMOS ALGÚN BOSS?🧟",
       "duration_raw": "5h55m20s",
-      "score": 37.74,
+      "score": 36.76,
       "radar_rank": 2,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-14T19:17:12Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -278,7 +278,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 246346,
+      "view_count": 246395,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/1137399e13b1f8674a36_elxokas_319617525735_1797275827//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -292,9 +292,9 @@
       "source_id": "2959664383",
       "title": "🥳DÍA DE FIESTA🥳DE LA QUE TE VA A DAR ESTA🥳RAID DE 10 EN EL WOW🥳TIRAMOS CONTENIDO Y JODEMOS CAPRICORNIO🥳(O ESO ESPERO XD)🥳",
       "duration_raw": "4h20m24s",
-      "score": 36.7,
+      "score": 35.73,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-15T19:03:13Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -303,7 +303,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 166156,
+      "view_count": 166237,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/041c88c0cd1f5a27151b_elxokas_319815455590_1797361388//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -317,9 +317,9 @@
       "source_id": "2958127940",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "47h50m40s",
-      "score": 35.15,
+      "score": 34.17,
       "radar_rank": 2,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-13T23:53:35Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -328,7 +328,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 678821,
+      "view_count": 678822,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/2f0b4c442cd641d8f1ca_thegrefg_318599942370_1797206007//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -342,9 +342,9 @@
       "source_id": "2960860666",
       "title": "IRL EL KEY LENTO (EL PUEBLO DE JASON) TACÓN O ME VOY 😛",
       "duration_raw": "1h59m33s",
-      "score": 33.9,
+      "score": 32.93,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-17T01:19:06Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -353,7 +353,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 70268,
+      "view_count": 70366,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/f26fe66f596e2e297f79_juansguarnizo_320294839639_1797470341//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -367,9 +367,9 @@
       "source_id": "2956901227",
       "title": "🟥EL MEJOR STREAMER🟥OUTLAST 2🟥TERROR NIGHT🟥SOY DIOS🟥ROCKET LEAGUE🟥TORNEO🟥A POR EL 3🟥NO FALLO🟥SHOW DAY🟥SHORT STREAM🟥CLIP FARMING🟥",
       "duration_raw": "4h2m41s",
-      "score": 29.66,
+      "score": 28.69,
       "radar_rank": 2,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-12T19:31:23Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -378,7 +378,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 222082,
+      "view_count": 222164,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/6012a493a178681670dd_peereira7_318641815140_1797103877//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -392,9 +392,9 @@
       "source_id": "2956112728",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "47h50m40s",
-      "score": 28.32,
+      "score": 27.34,
       "radar_rank": 3,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-12T00:01:49Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -403,7 +403,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 838976,
+      "view_count": 838977,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/66368b373e2b0987919c_thegrefg_318578980194_1797033702//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -417,9 +417,9 @@
       "source_id": "2955863720",
       "title": "2009 TYPE STREAM ⭐ LEFT 4 DEAD CUSTOMIZADO 🧟‍♂️ CLAUDEADA 🤖 - Left 4 Dead 2 ft. Andrés y Guille",
       "duration_raw": "4h54m10s",
-      "score": 27.63,
+      "score": 26.65,
       "radar_rank": 1,
-      "detected_at": "2026-12-18T07:49:13.386163+00:00",
+      "detected_at": "2026-12-18T14:40:31.928570+00:00",
       "published_at": "2026-12-11T19:14:15Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -428,7 +428,7 @@
       "uploader_verified": true,
       "uploader": "IlloJuan",
       "uploader_id": "90075649",
-      "view_count": 678004,
+      "view_count": 678813,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/f426960931c7b3d3527c_illojuan_318576007522_1797016448/thumb/custom-f99c9e4c-ab63-428d-8de1-f646184aad67-%{width}x%{height}.jpeg"
     }
   ]
