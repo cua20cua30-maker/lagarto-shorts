@@ -20,7 +20,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-18T23:00:36.295396+00:00"
+      "updated_at": "2026-12-19T01:58:59.318704+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -56,7 +56,11 @@
       "pacing": [
         {
           "pattern": "short_hook",
-          "observations": 3
+          "observations": 2
+        },
+        {
+          "pattern": "medium_hook",
+          "observations": 1
         }
       ],
       "language": [],
@@ -64,7 +68,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-18T23:00:36.295562+00:00"
+      "updated_at": "2026-12-19T01:58:59.318822+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -92,7 +96,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-18T23:00:36.295751+00:00"
+      "updated_at": "2026-12-19T01:58:59.318950+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -117,7 +121,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-18T23:00:36.295974+00:00"
+      "updated_at": "2026-12-19T01:58:59.319133+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -186,7 +190,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-18T23:00:36.296074+00:00"
+      "updated_at": "2026-12-19T01:58:59.319208+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -210,7 +214,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-18T23:00:36.296149+00:00"
+      "updated_at": "2026-12-19T01:58:59.319269+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -335,5 +339,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-18T23:00:36.296151+00:00"
+  "updated_at": "2026-12-19T01:58:59.319271+00:00"
 }
