@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:28:28.454538+00:00",
+  "generated_at": "2026-12-20T05:31:42.754841+00:00",
   "research": {
     "google_trends_es": {
       "status": "ok",
       "items": [
+        "nuggets - lakers",
+        "mavericks - bulls",
+        "nicole kidman",
+        "nfl",
+        "absentismo laboral",
+        "celine dion",
         "real zaragoza - hércules de alicante",
         "hay escena post creditos en doomsday",
-        "fran rivera",
         "daniel betancourt",
-        "penelope cruz",
-        "ricky martin",
-        "river",
-        "ryan gosling",
-        "hornets - trail blazers",
-        "glen powell"
+        "fran rivera"
       ]
     },
     "youtube_popular_titles": {
