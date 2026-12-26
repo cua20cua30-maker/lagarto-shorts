@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-12-26T02:01:46.188970+00:00",
+  "generated_at": "2026-12-26T08:54:32.220124+00:00",
   "mode": "vod_only",
   "source_priority": [
     "twitch",
@@ -42,9 +42,9 @@
       "source_id": "2966828208",
       "title": "FELIZ NAVIDAD 🎄 AFEITADOS Y UNTADOS EN MANTEQUILLA 🥰 - Split Fiction ft. Andrés #3",
       "duration_raw": "7h42m0s",
-      "score": 41.69,
+      "score": 40.71,
       "radar_rank": 0,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-23T15:51:19Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -53,7 +53,7 @@
       "uploader_verified": true,
       "uploader": "IlloJuan",
       "uploader_id": "90075649",
-      "view_count": 484960,
+      "view_count": 489446,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/74268cdbe96eacb086c2_illojuan_318746155491_1798041072//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -67,9 +67,9 @@
       "source_id": "2964084926",
       "title": "STREAM DE GIRLS 💅 ENSEÑANDO A FABIANA A JUGAR FORTNITE ✨#EpicPartner #Fortnite #Publi",
       "duration_raw": "2h38m10s",
-      "score": 31.4,
+      "score": 30.41,
       "radar_rank": 0,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-20T15:48:39Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -78,7 +78,7 @@
       "uploader_verified": true,
       "uploader": "auronplay",
       "uploader_id": "459331509",
-      "view_count": 412288,
+      "view_count": 414811,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/bb8fc2cff7f3178dbc08_auronplay_318660966498_1797781711/thumb/custom-2dcb3d9d-58b4-4fce-819d-fc91cfdf252a-%{width}x%{height}.jpeg"
     },
     {
@@ -92,9 +92,9 @@
       "source_id": "2967000964",
       "title": "🎅PAPÁ XOKEL🎅20.000€ EN REGALOS PARA TODOS🎅SORTEOS MUNDIALES🎅",
       "duration_raw": "6h23m46s",
-      "score": 42.2,
+      "score": 41.22,
       "radar_rank": 0,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-23T19:27:48Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -103,7 +103,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 346433,
+      "view_count": 346930,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/3261bd350efdb68e2454_elxokas_318748342371_1798054063//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -117,9 +117,9 @@
       "source_id": "2968547146",
       "title": "☢️EL MEJOR STREAMER☢️MINECRAFT HARDCORE 2☢️DIA 7☢️BUEN TRY☢️HOY☢️0 BOSSES☢️TRY 50☢️FELIZ NAVIDAD☢️RESACA☢️HISTORICA☢️SHOW☢️CLIP☢️FARM☢️RL☢️",
       "duration_raw": "4h33m56s",
-      "score": 48.66,
+      "score": 47.68,
       "radar_rank": 0,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-25T16:39:12Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -128,7 +128,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 336144,
+      "view_count": 339367,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/39edc6254e2d47b25ef2_peereira7_318763483875_1798216745//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -142,9 +142,9 @@
       "source_id": "2967049058",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "47h50m30s",
-      "score": 42.33,
+      "score": 41.35,
       "radar_rank": 1,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-23T20:21:54Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -153,7 +153,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 673219,
+      "view_count": 673317,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/f9e0a501ce09ca393e31_thegrefg_316367613650_1798057308//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -167,9 +167,9 @@
       "source_id": "2966956346",
       "title": "QSMP y MINECRAFT CON ESOS 4 🥰😍",
       "duration_raw": "6h16m20s",
-      "score": 34.99,
+      "score": 34.05,
       "radar_rank": 0,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-23T18:36:53Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -178,7 +178,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 128185,
+      "view_count": 128909,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/70e2e508417852d08cb1_juansguarnizo_321794271836_1798051008//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -192,9 +192,9 @@
       "source_id": "2967652925",
       "title": "🟥EL MEJOR STREAMER🟥MINECRAFT HARDCORE 2🟥DIA 6🟥IMPASABLE🟥FELIZ🟥NAVIDAD🟥MEGA SHOW🟥0 BOSSES🟥37 TRY🟥ODIO AGUSTIN51🟥CLIP FARMING🟥",
       "duration_raw": "4h15m5s",
-      "score": 44.75,
+      "score": 43.76,
       "radar_rank": 1,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-24T13:14:58Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -203,7 +203,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 283287,
+      "view_count": 284188,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/d9f36f15837a7e7bdede_peereira7_318702511586_1798118091//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -217,9 +217,9 @@
       "source_id": "2966942283",
       "title": "☢️EL MEJOR STREAMER☢️MINECRAFT HARDCORE 2☢️DIA 5☢️HOY DRAGON☢️AURA☢️ESTOY EN CASA☢️CORUÑA☢️FELIZ NAVIDAD☢️ROCKET LEAGUE☢️W JAY WHELEER☢️SHOW",
       "duration_raw": "4h35m54s",
-      "score": 42.04,
+      "score": 41.06,
       "radar_rank": 2,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-23T18:19:22Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -228,7 +228,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 325492,
+      "view_count": 325923,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/a7517623f5ac13bf26b6_peereira7_318743289060_1798049957//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -242,9 +242,9 @@
       "source_id": "2965961011",
       "title": "TEASER DEL DOCUMENTAL 🥊 DÍA 14 EN VICE CITY 🍸 EL MEJOR ATRACO DEL JUEGO 🏧 PAPEL Y BOLI ✍- Grand Theft Auto VI #14",
       "duration_raw": "8h17m0s",
-      "score": 38.45,
+      "score": 37.46,
       "radar_rank": 1,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-22T17:09:01Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -253,7 +253,7 @@
       "uploader_verified": true,
       "uploader": "IlloJuan",
       "uploader_id": "90075649",
-      "view_count": 742815,
+      "view_count": 744842,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/ae216b0cf3c718ecf657_illojuan_318736218851_1797959335/thumb/custom-321f8a3c-6775-4227-b8c1-5aa89c716a4c-%{width}x%{height}.jpeg"
     },
     {
@@ -267,9 +267,9 @@
       "source_id": "2965890665",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "27h3m17s",
-      "score": 38.23,
+      "score": 37.24,
       "radar_rank": 3,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-22T15:36:15Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -278,7 +278,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 323920,
+      "view_count": 323923,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/280c90b820a4dec10e60_thegrefg_316363081938_1797953770//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -292,9 +292,9 @@
       "source_id": "2965080275",
       "title": "HE VUELTO 😱 SI GANO, REGALO UNA NVIDIA 5080 PARA EL CHAT 🚀 #publi",
       "duration_raw": "3h34m5s",
-      "score": 36.55,
+      "score": 35.57,
       "radar_rank": 5,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-21T17:53:37Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -303,7 +303,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 121462,
+      "view_count": 121478,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/c07d3707f2e6575e2ab2_thegrefg_316359704786_1797875611//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -317,9 +317,9 @@
       "source_id": "2966083785",
       "title": "CHISME, JUEGO CON \"AMIGOS\" y QSMP :)",
       "duration_raw": "7h50m30s",
-      "score": 33.46,
+      "score": 32.48,
       "radar_rank": 1,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-22T19:33:45Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -328,7 +328,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 154705,
+      "view_count": 154828,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/66737766356791825723_juansguarnizo_322978361179_1797968020//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -342,9 +342,9 @@
       "source_id": "2965244094",
       "title": "MI FINAL DE GTA VI :D",
       "duration_raw": "4h42m10s",
-      "score": 28.5,
+      "score": 27.52,
       "radar_rank": 2,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-21T21:02:25Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -353,7 +353,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 128503,
+      "view_count": 128566,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/c5206aca9c88ff87a48d_juansguarnizo_322841548634_1797886940//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -367,9 +367,9 @@
       "source_id": "2963055647",
       "title": "100K RECAUDADOS 🥰 DÍA 13 EN LEÓNIDA 🦩 50% DEL JUEGO 🥀 MAÑANA ME LO PASO 👌 - Grand Theft Auto VI #13",
       "duration_raw": "6h17m0s",
-      "score": 27.72,
+      "score": 26.74,
       "radar_rank": 2,
-      "detected_at": "2026-12-26T02:01:42.003782+00:00",
+      "detected_at": "2026-12-26T08:54:29.232383+00:00",
       "published_at": "2026-12-19T14:05:36Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -378,7 +378,7 @@
       "uploader_verified": true,
       "uploader": "IlloJuan",
       "uploader_id": "90075649",
-      "view_count": 728464,
+      "view_count": 728860,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/90449da8bb8fa855f925_illojuan_318703468899_1797689129/thumb/custom-99708269-f21e-43f6-8ca9-aecd16341084-%{width}x%{height}.jpeg"
     }
   ]
