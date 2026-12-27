@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-27T09:49:04.131298+00:00"
+      "updated_at": "2026-12-27T16:47:40.262645+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -84,7 +84,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-27T09:49:04.131383+00:00"
+      "updated_at": "2026-12-27T16:47:40.262710+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -104,7 +104,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T09:49:04.131517+00:00"
+      "updated_at": "2026-12-27T16:47:40.262938+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -177,7 +177,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T09:49:04.131585+00:00"
+      "updated_at": "2026-12-27T16:47:40.263055+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -201,7 +201,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T09:49:04.131652+00:00"
+      "updated_at": "2026-12-27T16:47:40.263187+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -326,5 +326,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-27T09:49:04.131654+00:00"
+  "updated_at": "2026-12-27T16:47:40.263191+00:00"
 }
