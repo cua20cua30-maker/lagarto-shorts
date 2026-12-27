@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-26T23:24:15.308810+00:00"
+      "updated_at": "2026-12-27T02:43:15.468018+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -64,7 +64,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-26T23:24:15.308862+00:00"
+      "updated_at": "2026-12-27T02:43:15.468077+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -84,7 +84,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-26T23:24:15.308918+00:00"
+      "updated_at": "2026-12-27T02:43:15.468121+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -104,7 +104,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-26T23:24:15.309072+00:00"
+      "updated_at": "2026-12-27T02:43:15.468307+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -177,7 +177,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-26T23:24:15.309147+00:00"
+      "updated_at": "2026-12-27T02:43:15.468397+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -189,7 +189,11 @@
       "pacing": [
         {
           "pattern": "short_hook",
-          "observations": 3
+          "observations": 2
+        },
+        {
+          "pattern": "medium_hook",
+          "observations": 1
         }
       ],
       "language": [],
@@ -197,7 +201,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-26T23:24:15.309203+00:00"
+      "updated_at": "2026-12-27T02:43:15.468485+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -322,5 +326,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-26T23:24:15.309204+00:00"
+  "updated_at": "2026-12-27T02:43:15.468487+00:00"
 }
