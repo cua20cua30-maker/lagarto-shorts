@@ -24,7 +24,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 2,
-      "updated_at": "2026-12-27T16:47:40.262645+00:00"
+      "updated_at": "2026-12-27T21:14:55.717574+00:00"
     },
     "Rubius": {
       "hook_types": [
@@ -55,16 +55,21 @@
       ],
       "pacing": [
         {
-          "pattern": "medium_hook",
+          "pattern": "long_context_hook",
           "observations": 1
         }
       ],
-      "language": [],
+      "language": [
+        {
+          "pattern": "question_language",
+          "observations": 1
+        }
+      ],
       "reaction_patterns": [],
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-27T09:49:04.131351+00:00"
+      "updated_at": "2026-12-27T21:14:55.717645+00:00"
     },
     "ElXokas": {
       "hook_types": [
@@ -84,7 +89,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-27T16:47:40.262710+00:00"
+      "updated_at": "2026-12-27T21:14:55.717689+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -104,7 +109,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T16:47:40.262938+00:00"
+      "updated_at": "2026-12-27T21:14:55.717864+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -177,7 +182,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T16:47:40.263055+00:00"
+      "updated_at": "2026-12-27T21:14:55.717953+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -201,7 +206,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-27T16:47:40.263187+00:00"
+      "updated_at": "2026-12-27T21:14:55.718038+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -326,5 +331,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-27T16:47:40.263191+00:00"
+  "updated_at": "2026-12-27T21:14:55.718040+00:00"
 }
