@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T21:14:55.591953+00:00",
+  "generated_at": "2026-12-28T01:28:33.745526+00:00",
   "research": {
     "google_trends_es": {
       "status": "ok",
       "items": [
-        "omer kutluay",
-        "tv3 directe",
-        "kutluay",
-        "cachemira",
-        "iphone 20",
-        "rockets - thunder",
-        "sergio llull",
-        "les borges blanques",
-        "quique sánchez flores",
-        "calle de la montera"
+        "houston rockets contra oklahoma city thunder",
+        "grand theft auto",
+        "sentencia",
+        "spurs - hawks",
+        "el secreto",
+        "robert de niro",
+        "heat - hornets",
+        "timothée chalamet",
+        "cavaliers - wizards",
+        "knicks - nets"
       ]
     },
     "youtube_popular_titles": {
