@@ -65,22 +65,22 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 1,
-      "updated_at": "2026-12-30T12:35:33.930476+00:00"
+      "updated_at": "2026-12-30T20:02:24.488279+00:00"
     },
     "ElXokas": {
       "hook_types": [
         {
           "pattern": "context_open",
-          "observations": 3
+          "observations": 2
         }
       ],
       "pacing": [
         {
-          "pattern": "medium_hook",
-          "observations": 2
+          "pattern": "long_context_hook",
+          "observations": 1
         },
         {
-          "pattern": "long_context_hook",
+          "pattern": "medium_hook",
           "observations": 1
         }
       ],
@@ -88,8 +88,8 @@
       "reaction_patterns": [],
       "story_structures": [],
       "learned_examples": [],
-      "sample_count": 3,
-      "updated_at": "2026-12-30T12:35:33.930651+00:00"
+      "sample_count": 2,
+      "updated_at": "2026-12-30T20:02:24.488386+00:00"
     },
     "Peereira7": {
       "hook_types": [
@@ -109,7 +109,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-30T12:35:33.930877+00:00"
+      "updated_at": "2026-12-30T20:02:24.488555+00:00"
     },
     "Ibai": {
       "hook_types": [
@@ -178,7 +178,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-30T12:35:33.930980+00:00"
+      "updated_at": "2026-12-30T20:02:24.488630+00:00"
     },
     "Juan Guarnizo": {
       "hook_types": [
@@ -202,7 +202,7 @@
       "story_structures": [],
       "learned_examples": [],
       "sample_count": 3,
-      "updated_at": "2026-12-30T12:35:33.931115+00:00"
+      "updated_at": "2026-12-30T20:02:24.488729+00:00"
     },
     "Davoo Xeneize": {
       "hook_types": [
@@ -327,5 +327,5 @@
       "updated_at": "2026-09-28T11:03:15.201356+00:00"
     }
   },
-  "updated_at": "2026-12-30T12:35:33.931118+00:00"
+  "updated_at": "2026-12-30T20:02:24.488730+00:00"
 }
