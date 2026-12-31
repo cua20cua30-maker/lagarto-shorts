@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-12-31T01:13:15.216896+00:00",
+  "generated_at": "2026-12-31T08:19:09.703169+00:00",
   "mode": "vod_only",
   "source_priority": [
     "twitch",
@@ -42,9 +42,9 @@
       "source_id": "2970485750",
       "title": "FELIZ NAVIDAD Y FELIZ A NOOO 🎄 REGRESO AL CLASH ROYALE PARA ENSEÑARLE A PEEREIRA CÓMO JUGAR #Publi",
       "duration_raw": "3h0m30s",
-      "score": 38.85,
+      "score": 37.84,
       "radar_rank": 0,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-27T19:12:01Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -53,7 +53,7 @@
       "uploader_verified": true,
       "uploader": "auronplay",
       "uploader_id": "459331509",
-      "view_count": 327202,
+      "view_count": 329868,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/2cf21dfb55e53750f51e_auronplay_318783760099_1798398714/thumb/custom-db762614-aaa0-45de-a391-546a5eef3382-%{width}x%{height}.jpeg"
     },
     {
@@ -67,9 +67,9 @@
       "source_id": "2971305198",
       "title": "☀️HE VUELTO☀️ATAQUE DE EEUU A CUBA☀️LAS GANANCIAS DE MRBEAST☀️HOY VARIETY POR FIN, CON JUEGAZO☀️",
       "duration_raw": "7h37m6s",
-      "score": 41.96,
+      "score": 40.95,
       "radar_rank": 1,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-28T16:56:17Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -78,7 +78,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 323185,
+      "view_count": 323456,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/57ba24fbac8757506a0c_elxokas_319800203623_1798476972//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -92,9 +92,9 @@
       "source_id": "2973164621",
       "title": "☢️EL MEJOR STREAMER☢️MINECRAFT HARDCORE 2☢️DIA 12☢️TRY 58☢️AURA☢️PRIMER BOSS☢️SHOW DAY☢️SHORT STREAM☢️FIN DE AÑO☢️CLIP FARMING☢️AGUS NOOB☢️",
       "duration_raw": "2h45m23s",
-      "score": 47.63,
+      "score": 46.81,
       "radar_rank": 0,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-30T15:27:11Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -103,7 +103,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 230909,
+      "view_count": 234540,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/7d842eb391eb5201cdd4_peereira7_318810810467_1798644424//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -117,9 +117,9 @@
       "source_id": "2970555684",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "47h49m16s",
-      "score": 39.04,
+      "score": 38.02,
       "radar_rank": 1,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-27T20:28:07Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -128,7 +128,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 480431,
+      "view_count": 480445,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/6432b4a46b2b837289d1_thegrefg_316381336274_1798403281//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -142,9 +142,9 @@
       "source_id": "2970424178",
       "title": "QSMP Y SIENDO UN JURADO ESTRICO 😡",
       "duration_raw": "6h24m50s",
-      "score": 40.51,
+      "score": 39.5,
       "radar_rank": 2,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-27T18:03:31Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -153,7 +153,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 126951,
+      "view_count": 127038,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/ba693a0c57927787d48c_juansguarnizo_322927129306_1798394606//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -167,9 +167,9 @@
       "source_id": "2972255723",
       "title": "☢️EL MEJOR STREAMER☢️MINECRAFT☢️DIA 9☢️HOY BOSSES☢️TRY SERIO☢️AURA☢️A POR ELLOS☢️LO HAREMOS☢️HISTORIA☢️MEGA SHOW☢️UN TRY DAY☢️NAVIDAD☢️CLIP☢",
       "duration_raw": "4h31m3s",
-      "score": 45.35,
+      "score": 44.34,
       "radar_rank": 1,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-29T16:39:53Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -178,7 +178,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 372762,
+      "view_count": 374017,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/814d95bd430cc67e6c9f_peereira7_318752136290_1798562387//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -192,9 +192,9 @@
       "source_id": "2971290288",
       "title": "☢️EL MEJOR STREAMER☢️MINECRAFT☢️DIA 9☢️HOY BOSSES☢️TRY SERIO☢️AURA☢️A POR ELLOS☢️LO HAREMOS☢️HISTORIA☢️MEGA SHOW☢️UN TRY DAY☢️NAVIDAD☢️CLIP☢",
       "duration_raw": "3h7m21s",
-      "score": 41.91,
+      "score": 40.9,
       "radar_rank": 2,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-28T16:36:18Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -203,7 +203,7 @@
       "uploader_verified": true,
       "uploader": "Peereira7",
       "uploader_id": "182714869",
-      "view_count": 297803,
+      "view_count": 298228,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/fc598c27a7ae1b67f1ba_peereira7_318740999522_1798475771//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -217,9 +217,9 @@
       "source_id": "2972371388",
       "title": "👼🏽ÚLTIMO STREAM DEL AÑO👼🏽RAID DE WOW 21:30 Y VUELVO EL DÍA 2👼🏽",
       "duration_raw": "5h24m8s",
-      "score": 41.58,
+      "score": 40.61,
       "radar_rank": 0,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-29T18:59:30Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -228,7 +228,7 @@
       "uploader_verified": true,
       "uploader": "elxokas",
       "uploader_id": "31919607",
-      "view_count": 174725,
+      "view_count": 175509,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/3ae1abdbeefc7f1b6ff9_elxokas_319952893797_1798570765//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -242,9 +242,9 @@
       "source_id": "2972439802",
       "title": "ÚLTIMO DIRECTO DEL AÑO / The North Gala 2026 + juego de doblaje con amigos 🌕",
       "duration_raw": "4h54m0s",
-      "score": 38.41,
+      "score": 37.47,
       "radar_rank": 0,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-29T20:13:26Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -253,7 +253,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 123213,
+      "view_count": 124263,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/e0c875f04766f1a348a7_juansguarnizo_322959655386_1798575201//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -267,9 +267,9 @@
       "source_id": "2971373882",
       "title": "QSMP preparando la fiesta de Año Nuevo del Nuevo Nuevo Norte con Gabriella 🤓",
       "duration_raw": "6h1m10s",
-      "score": 34.63,
+      "score": 33.63,
       "radar_rank": 1,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-28T18:17:04Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -278,7 +278,7 @@
       "uploader_verified": false,
       "uploader": "juansguarnizo",
       "uploader_id": "121510236",
-      "view_count": 122247,
+      "view_count": 122391,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d1m7jfoe9zdc1j/59fd5f212aa90a970cb7_juansguarnizo_322942677722_1798481819//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -292,9 +292,9 @@
       "source_id": "2968708051",
       "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
       "duration_raw": "46h53m51s",
-      "score": 32.14,
+      "score": 31.13,
       "radar_rank": 3,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-25T20:13:28Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -303,7 +303,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 638654,
+      "view_count": 638657,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/6047bcd7db49facf434c_thegrefg_316374316370_1798229602//thumb/thumb0-%{width}x%{height}.jpg"
     },
     {
@@ -317,9 +317,9 @@
       "source_id": "2970482342",
       "title": "PASS ROYALE GRATIS PARA TODOS EN CLASH ROYALE 🤑🤑🤑",
       "duration_raw": "1h19m16s",
-      "score": 23.58,
+      "score": 22.57,
       "radar_rank": 2,
-      "detected_at": "2026-12-31T01:13:08.587008+00:00",
+      "detected_at": "2026-12-31T08:19:05.410270+00:00",
       "published_at": "2026-12-27T19:08:14Z",
       "status": "discovered",
       "authorization_status": "authorized_owner",
@@ -328,7 +328,7 @@
       "uploader_verified": true,
       "uploader": "TheGrefg",
       "uploader_id": "48878319",
-      "view_count": 37921,
+      "view_count": 37953,
       "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/91a5a9e5578b147a076a_thegrefg_316381098066_1798398489//thumb/thumb0-%{width}x%{height}.jpg"
     }
   ]
