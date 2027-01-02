@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T19:27:05.337579+00:00",
+  "generated_at": "2027-01-02T00:53:23.491794+00:00",
   "research": {
     "google_trends_es": {
       "status": "ok",
       "items": [
-        "leeds - everton",
-        "robinio vaz",
-        "todoterreno",
-        "las pensiones",
-        "arturo pérez-reverte",
-        "narnia",
-        "noticias real madrid",
-        "presidente",
-        "drew barrymore",
-        "iker casillas"
+        "bbc",
+        "victor wembanyama",
+        "cnn",
+        "mercado de fichajes",
+        "bancos europeos cortan banca online",
+        "cuba estados unidos",
+        "el base estadounidense johnny davis confirma su fichaje por el real madrid de baloncesto tras finalizar su etapa en el korfez basket",
+        "action",
+        "noticias granada",
+        "virus gripe"
       ]
     },
     "youtube_popular_titles": {
