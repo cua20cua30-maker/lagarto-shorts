@@ -1,4 +1,513 @@
 {
   "schema_version": 1,
-  "jobs": []
+  "generated_at": "2027-01-02T19:52:23.444247+00:00",
+  "jobs": [
+    {
+      "job_id": "render:clip:twitch:vod:2970485750",
+      "clip_id": "clip:twitch:vod:2970485750",
+      "candidate_id": "twitch:vod:2970485750",
+      "source_url": "https://www.twitch.tv/videos/2970485750",
+      "source_creator": "AuronPlay",
+      "title": "FELIZ NAVIDAD Y FELIZ A NOOO 🎄 REGRESO AL CLASH ROYALE PARA ENSEÑARLE A PEEREIRA CÓMO JUGAR #Publi",
+      "strategy": {
+        "candidate_id": "twitch:vod:2970485750",
+        "source_creator": "AuronPlay",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2970485750"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2972371388",
+      "clip_id": "clip:twitch:vod:2972371388",
+      "candidate_id": "twitch:vod:2972371388",
+      "source_url": "https://www.twitch.tv/videos/2972371388",
+      "source_creator": "ElXokas",
+      "title": "👼🏽ÚLTIMO STREAM DEL AÑO👼🏽RAID DE WOW 21:30 Y VUELVO EL DÍA 2👼🏽",
+      "strategy": {
+        "candidate_id": "twitch:vod:2972371388",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2972371388"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2974110542",
+      "clip_id": "clip:twitch:vod:2974110542",
+      "candidate_id": "twitch:vod:2974110542",
+      "source_url": "https://www.twitch.tv/videos/2974110542",
+      "source_creator": "Peereira7",
+      "title": "🍀EL MEJOR STREAMER🍀MINECRAFT HARDCORE 2🍀DIA 13🍀TRY 62🍀CLASH ROYALE🍀CAMPANADAS🍀ROCKET LEAGUE🍀LAST DANCE🍀ADIOS 2026🍀CLIP FARMING🍀",
+      "strategy": {
+        "candidate_id": "twitch:vod:2974110542",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2974110542"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2972445705",
+      "clip_id": "clip:twitch:vod:2972445705",
+      "candidate_id": "twitch:vod:2972445705",
+      "source_url": "https://www.twitch.tv/videos/2972445705",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2972445705",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2972445705"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2970424178",
+      "clip_id": "clip:twitch:vod:2970424178",
+      "candidate_id": "twitch:vod:2970424178",
+      "source_url": "https://www.twitch.tv/videos/2970424178",
+      "source_creator": "Juan Guarnizo",
+      "title": "QSMP Y SIENDO UN JURADO ESTRICO 😡",
+      "strategy": {
+        "candidate_id": "twitch:vod:2970424178",
+        "source_creator": "Juan Guarnizo",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2970424178"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2973164621",
+      "clip_id": "clip:twitch:vod:2973164621",
+      "candidate_id": "twitch:vod:2973164621",
+      "source_url": "https://www.twitch.tv/videos/2973164621",
+      "source_creator": "Peereira7",
+      "title": "☢️EL MEJOR STREAMER☢️MINECRAFT HARDCORE 2☢️DIA 12☢️TRY 58☢️AURA☢️PRIMER BOSS☢️SHOW DAY☢️SHORT STREAM☢️FIN DE AÑO☢️CLIP FARMING☢️AGUS NOOB☢️",
+      "strategy": {
+        "candidate_id": "twitch:vod:2973164621",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2973164621"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2972255723",
+      "clip_id": "clip:twitch:vod:2972255723",
+      "candidate_id": "twitch:vod:2972255723",
+      "source_url": "https://www.twitch.tv/videos/2972255723",
+      "source_creator": "Peereira7",
+      "title": "☢️EL MEJOR STREAMER☢️MINECRAFT☢️DIA 9☢️HOY BOSSES☢️TRY SERIO☢️AURA☢️A POR ELLOS☢️LO HAREMOS☢️HISTORIA☢️MEGA SHOW☢️UN TRY DAY☢️NAVIDAD☢️CLIP☢",
+      "strategy": {
+        "candidate_id": "twitch:vod:2972255723",
+        "source_creator": "Peereira7",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2972255723"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2971305198",
+      "clip_id": "clip:twitch:vod:2971305198",
+      "candidate_id": "twitch:vod:2971305198",
+      "source_url": "https://www.twitch.tv/videos/2971305198",
+      "source_creator": "ElXokas",
+      "title": "☀️HE VUELTO☀️ATAQUE DE EEUU A CUBA☀️LAS GANANCIAS DE MRBEAST☀️HOY VARIETY POR FIN, CON JUEGAZO☀️",
+      "strategy": {
+        "candidate_id": "twitch:vod:2971305198",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2971305198"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2970555684",
+      "clip_id": "clip:twitch:vod:2970555684",
+      "candidate_id": "twitch:vod:2970555684",
+      "source_url": "https://www.twitch.tv/videos/2970555684",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2970555684",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2970555684"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2972439802",
+      "clip_id": "clip:twitch:vod:2972439802",
+      "candidate_id": "twitch:vod:2972439802",
+      "source_url": "https://www.twitch.tv/videos/2972439802",
+      "source_creator": "Juan Guarnizo",
+      "title": "ÚLTIMO DIRECTO DEL AÑO / The North Gala 2026 + juego de doblaje con amigos 🌕",
+      "strategy": {
+        "candidate_id": "twitch:vod:2972439802",
+        "source_creator": "Juan Guarnizo",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2972439802"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2976093999",
+      "clip_id": "clip:twitch:vod:2976093999",
+      "candidate_id": "twitch:vod:2976093999",
+      "source_url": "https://www.twitch.tv/videos/2976093999",
+      "source_creator": "ElXokas",
+      "title": "🤖VOY A CREAR UN RPG PERO MUUY GUAPO🤖PRIMER STREAM DEL AÑO VIBECODING🤖PARTICIPAMOS EN LA AI JAM DE ASMONGOLD?🤖rpgmuyguapo@gmail.com🤖",
+      "strategy": {
+        "candidate_id": "twitch:vod:2976093999",
+        "source_creator": "ElXokas",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "long_context_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2976093999"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2971373882",
+      "clip_id": "clip:twitch:vod:2971373882",
+      "candidate_id": "twitch:vod:2971373882",
+      "source_url": "https://www.twitch.tv/videos/2971373882",
+      "source_creator": "Juan Guarnizo",
+      "title": "QSMP preparando la fiesta de Año Nuevo del Nuevo Nuevo Norte con Gabriella 🤓",
+      "strategy": {
+        "candidate_id": "twitch:vod:2971373882",
+        "source_creator": "Juan Guarnizo",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "medium_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2971373882"
+    },
+    {
+      "job_id": "render:clip:twitch:vod:2974318606",
+      "clip_id": "clip:twitch:vod:2974318606",
+      "candidate_id": "twitch:vod:2974318606",
+      "source_url": "https://www.twitch.tv/videos/2974318606",
+      "source_creator": "TheGrefg",
+      "title": "EL CINE DE GREFG 🚬 EN DIRECTO 24/7 🔴",
+      "strategy": {
+        "candidate_id": "twitch:vod:2974318606",
+        "source_creator": "TheGrefg",
+        "hook_pattern": "context_open",
+        "trend_hook_examples": [],
+        "pacing_pattern": "short_hook",
+        "learned_edit_style": "emotion_driven_pencil_animation",
+        "learned_format": "vertical_9_16",
+        "max_duration_seconds": 58.5,
+        "transformation": [
+          "cold_open_to_strongest_moment",
+          "remove_dead_air",
+          "original_audio_primary",
+          "pencil_character_visuals",
+          "vertical_9_16",
+          "captions_with_readable_timing",
+          "payoff_before_end",
+          "emotion_aware_selection",
+          "trend_informed_metadata"
+        ],
+        "global_learning_pattern": null,
+        "creator_learning_pattern": null,
+        "emotion_learning_pattern": null,
+        "trend_research_timestamp": "2027-01-02T19:52:22.955252+00:00",
+        "publish_gate": {
+          "authorization_required": true,
+          "transformative_edit_required": true
+        }
+      },
+      "status": "queued",
+      "idempotency_key": "render:clip:twitch:vod:2974318606"
+    }
+  ]
 }

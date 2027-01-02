@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T14:46:04.148284+00:00",
+  "generated_at": "2027-01-02T19:52:22.955252+00:00",
   "research": {
     "google_trends_es": {
       "status": "ok",
       "items": [
-        "levante - valencia c. f.",
-        "arsenal - ipswich",
-        "nottingham forest - fulham",
-        "brentford - crystal palace",
-        "liverpool - coventry city",
-        "torino - venezia",
-        "abu dabi",
-        "j. k. rowling",
-        "fiorentina - lazio",
-        "rayo vallecano"
+        "espanyol - barcelona",
+        "rcd espanyol - barcelona",
+        "monza - milan",
+        "real madrid castilla club de fútbol contra club esportiu europa",
+        "posiciones de a.s. roma contra frosinone calcio",
+        "valencia basket",
+        "junts per catalunya",
+        "obradoiro",
+        "kaja kallas",
+        "marcelo"
       ]
     },
     "youtube_popular_titles": {

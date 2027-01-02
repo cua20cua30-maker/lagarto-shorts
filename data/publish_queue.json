@@ -1,4 +1,162 @@
 {
   "schema_version": 1,
-  "jobs": []
+  "generated_at": "2027-01-02T19:52:23.444247+00:00",
+  "jobs": [
+    {
+      "job_id": "publish:clip:twitch:vod:2970485750",
+      "clip_id": "clip:twitch:vod:2970485750",
+      "candidate_id": "twitch:vod:2970485750",
+      "source_creator": "AuronPlay",
+      "title": "Lagarto | AuronPlay",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2970485750"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2972371388",
+      "clip_id": "clip:twitch:vod:2972371388",
+      "candidate_id": "twitch:vod:2972371388",
+      "source_creator": "ElXokas",
+      "title": "Lagarto | ElXokas",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2972371388"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2974110542",
+      "clip_id": "clip:twitch:vod:2974110542",
+      "candidate_id": "twitch:vod:2974110542",
+      "source_creator": "Peereira7",
+      "title": "Lagarto | Peereira7",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2974110542"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2972445705",
+      "clip_id": "clip:twitch:vod:2972445705",
+      "candidate_id": "twitch:vod:2972445705",
+      "source_creator": "TheGrefg",
+      "title": "Lagarto | TheGrefg",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2972445705"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2970424178",
+      "clip_id": "clip:twitch:vod:2970424178",
+      "candidate_id": "twitch:vod:2970424178",
+      "source_creator": "Juan Guarnizo",
+      "title": "Lagarto | Juan Guarnizo",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2970424178"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2973164621",
+      "clip_id": "clip:twitch:vod:2973164621",
+      "candidate_id": "twitch:vod:2973164621",
+      "source_creator": "Peereira7",
+      "title": "Lagarto | Peereira7",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2973164621"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2972255723",
+      "clip_id": "clip:twitch:vod:2972255723",
+      "candidate_id": "twitch:vod:2972255723",
+      "source_creator": "Peereira7",
+      "title": "Lagarto | Peereira7",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2972255723"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2971305198",
+      "clip_id": "clip:twitch:vod:2971305198",
+      "candidate_id": "twitch:vod:2971305198",
+      "source_creator": "ElXokas",
+      "title": "Lagarto | ElXokas",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2971305198"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2970555684",
+      "clip_id": "clip:twitch:vod:2970555684",
+      "candidate_id": "twitch:vod:2970555684",
+      "source_creator": "TheGrefg",
+      "title": "Lagarto | TheGrefg",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2970555684"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2972439802",
+      "clip_id": "clip:twitch:vod:2972439802",
+      "candidate_id": "twitch:vod:2972439802",
+      "source_creator": "Juan Guarnizo",
+      "title": "Lagarto | Juan Guarnizo",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2972439802"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2976093999",
+      "clip_id": "clip:twitch:vod:2976093999",
+      "candidate_id": "twitch:vod:2976093999",
+      "source_creator": "ElXokas",
+      "title": "Lagarto | ElXokas",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2976093999"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2971373882",
+      "clip_id": "clip:twitch:vod:2971373882",
+      "candidate_id": "twitch:vod:2971373882",
+      "source_creator": "Juan Guarnizo",
+      "title": "Lagarto | Juan Guarnizo",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2971373882"
+    },
+    {
+      "job_id": "publish:clip:twitch:vod:2974318606",
+      "clip_id": "clip:twitch:vod:2974318606",
+      "candidate_id": "twitch:vod:2974318606",
+      "source_creator": "TheGrefg",
+      "title": "Lagarto | TheGrefg",
+      "description": "Short transformado a partir de material autorizado, con edición y contexto original.",
+      "status": "blocked_until_rendered",
+      "authorization_status": "authorized",
+      "transformative_edit_required": true,
+      "idempotency_key": "publish:clip:twitch:vod:2974318606"
+    }
+  ]
 }
